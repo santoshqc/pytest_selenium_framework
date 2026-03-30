@@ -43,7 +43,10 @@ pytest-framework/
 * HTML reporting
 
 ---
-
+## 📌 Design Decisions
+- Used Pytest fixtures for reusable setup and teardown
+- Implemented Page Object Model (POM) for better maintainability
+- Used config file to avoid hardcoding test data
 ## ▶️ How to Run
 
 Install dependencies:
